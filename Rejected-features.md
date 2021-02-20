@@ -11,3 +11,9 @@ If you enable caching on your page the plugin events required to generate the sh
 Most importantly, if you define a 1200x640 pixel image in an `og:image` meta tag most social network platforms and chat applications will be able to resize and crop the image to match their template. If you want to be extra sure use a 1200x800 pixel image and make sure that your important content will be in a 1000x600 area in the middle of the image.
 
 Between a messy interface, bad performance, use of too much disk space, the necessity to disable caching (further hurting performance) and the fact that there is already a solution we felt that this feature made no sense to implement at all.
+
+## Support for third party extensions, CCKs, page builders and so on
+
+Our design goal was to provide Open Graph images for core Joomla content. We do not use third party CCKs, page builders etc. We use template overrides and Joomla core custom fields which turn Joomla into a very powerful CCK on its own right. Therefore we felt it is redundant supporting something that's not necessary and would overcomplicate the logic of the plugin.
+
+Third party extensions which do not fall under the content category can already set the title of the page and we can use it. If you want to override this behaviour you can create template overrides and set the `socialMagickText` and / or `socialMagickImage` properties in the Joomla application object to set your custom text and image respectively. Therefore you already have support for every possible third party extension using core Joomla features.
