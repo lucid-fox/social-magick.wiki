@@ -54,3 +54,39 @@ The typeface your open graph images should use. Social Magick looks for fonts in
 ### Font size (in points)
 
 Your desired font size, in points. If you mostly have short page titles, you can use a bigger font size. If you have very long page titles, stay around the default (32). If you define the font as too small, remember that people might not be able to read it when it's used in link previews, as it displays the image as much smaller.
+
+### Text color
+
+The color you want the generated text to be.
+
+### Maximum Text Height (px) & Maximum Text Width (px)
+
+These values define the bounding box for the text. (What is the maximum amount of space that the text can occupy if someone puts really long text in there?) It is easier to find these if you used some kind of design program (like Adobe Illustrator or Affinity Designer) to create your template. Then you can place a text box on the design where you want it, and check the dimensions like so:
+
+![Text bounding box example](https://github.com/lucid-fox/social-magick/blob/main/_assets/textbox-size.png)
+
+### Text Align
+
+Where should the text align with respect to the bounding box (above)? Like any text editor, the options are left, middle, and right.
+
+###  Centre text vertically?
+
+Should the text be vertically aligned in the center? The default is yes; by selecting "No", the text will align to the top of the text box.
+
+Let's see what happens if we select "No" in the cutout template:
+
+![Vertical alignment to top example](https://github.com/lucid-fox/social-magick/blob/main/_assets/vertical-align-top.png)
+
+Well, that doesn't look quite right, but it is definitely aligned to the top. We will fix the spacing in the next option:
+
+### Adjust Position Vertically from Top (px)
+
+How many pixels away from the top should the text be? Again, this is easier to figure out in an image program:
+![Screenshot showing textbox position in Affinity Designer](https://github.com/lucid-fox/social-magick/blob/main/_assets/y-position-from-top.png)
+
+In Affinity Designer, the bigger top left square means that it is showing the X and Y coordinates from the top left corner. Since we want the pixels away from the top, we will use the Y coordinate, and round it up to 93.
+
+That gives us this:
+![Vertical text positioning adjusted downward from the top](https://github.com/lucid-fox/social-magick/blob/main/_assets/vertical-positioning-top.png)
+
+Much better!
