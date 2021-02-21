@@ -19,3 +19,37 @@ For the purposes of this documentation, we are going to use the Cutout template 
 Here are the options that are pre-installed with the plugin:
 ![Cutout template options 1](https://github.com/lucid-fox/social-magick/blob/main/_assets/magick-options-1.png)
 ![Cutout template options 2](https://github.com/lucid-fox/social-magick/blob/main/_assets/magick-options-2.png)
+
+Let's go through them one-by-one.
+
+### Template Name
+
+This is going to be how you know which template to select in the menu, article, or category options. It should be short but memorable so that you can identify which template is which. For example, you can use properties of the template (like we did in the samples), or name them by where they should be used (like "default", "blog", or "events").
+
+### Template Image
+
+The basis of your template. If you are currently making open graph images for your site currently, you can save a blank version as a png and use that as your template. If you're not sure where to start, you can also remove the template image and select just a [background colour](#base-background-colour) instead.
+
+### Template Width
+
+The number of pixels wide your final Open Graph image should be. If it doesn't match your template image, your image will be resized and/or cropped to fit.
+
+### Template Height
+
+The number of pixels tall your final Open Graph image should be. If it doesn't match your template image, your image will be resized and/or cropped to fit.
+
+### Base Background Colour
+
+If you don't have a template image loaded, you can define a background colour for your open graph image instead.
+
+### Background Colour Opacity
+
+This is useful if you want to use an article image behind your template. Move the slider to the left to make the background colour more transparent. Move it to the right to make it more opaque. The default is all the way to the right, or 100% opaque.
+
+### Font for text
+
+The typeface your open graph images should use. Social Magick looks for fonts in the folder `plugins/system/socialmagick/fonts`; upload your desired font there, and it will be available for selection here. By default, Social Magick includes Open Sans (in both Bold and Bold Italic).
+
+### Font size (in points)
+
+Your desired font size, in points. If you mostly have short page titles, you can use a bigger font size. If you have very long page titles, stay around the default (32). If you define the font as too small, remember that people might not be able to read it when it's used in link previews, as it displays the image as much smaller.
