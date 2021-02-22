@@ -79,7 +79,7 @@ Let's see what happens if we select "No" in the cutout template:
 
 Well, that doesn't look quite right, but it is definitely aligned to the top. We will fix the spacing in the next option:
 
-### Adjust Position Vertically from Top (px)
+### Adjust Position Vertically from **Top** (px)
 
 How many pixels away from the top should the text be? Again, this is easier to figure out in an image program:
 ![Screenshot showing textbox position in Affinity Designer](https://github.com/lucid-fox/social-magick/blob/main/_assets/y-position-from-top.png)
@@ -90,3 +90,14 @@ That gives us this:
 ![Vertical text positioning adjusted downward from the top](https://github.com/lucid-fox/social-magick/blob/main/_assets/vertical-positioning-top.png)
 
 Much better!
+
+### Adjust Position Vertically from **Centre** (px)
+
+If we have set ["centre text vertically"](#centre-text-vertically) to "Yes", this text box replaces the above. This defines how many pixels from the centre of the template you want the **centre** of the textbox to be. This is a little confusing, so let's see another screenshot with the text centered vertically (and adjusted by 0, for now):
+
+
+It looks okay, but if you look closely, you can see it's not quite lined up to the center of the circle. If we go back to our design file, we see why:
+
+
+The center of the text box is above the center of the template, just by a bit.
+
